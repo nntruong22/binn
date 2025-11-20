@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tripy - Travel Landing Page</title>
+    <link rel="stylesheet" href="style.css" />
+
+
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <div class="logo" id="logo" title="Try clicking me 5 times... 👀">
+        Tripy
+      </div>
+    <ul class="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#discount">Discount</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+      <div class="nav-auth-buttons">
+    <div class="nav-auth-buttons" id="authButtons">
+      <button class="btn-login" id="btnOpenLogin">Login</button>
+      <button class="btn-open-register" id="btnOpenRegister">Register</button>
+    </div>
+
+    <div class="user-profile" id="userProfile" style="display: none;">
+      <span id="userNameDisplay">User</span>
+      <button id="btnLogout" title="Đăng xuất">Logout</button>
+    </div>
+      </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="hero container" id="home">
+      <div>
+        <h1>Dare to live the life you've always wanted.</h1>
+        <p>
+          Life is either a daring adventure or nothing. So, better get started.
+        </p>
+       <div class="search-box">
+  <div class="input-group">
+        <span>📍</span>
+        <input type="text" id="searchDest" placeholder="Where to go?" list="location-list">
+        <datalist id="location-list">
+          <option value="Japan">
+          <option value="Turkey">
+          <option value="India">
+          <option value="Chile">
+        </datalist>
+      </div>
+
+    <div class="input-group">
+      <span>📅</span>
+      <input type="text" id="searchDate" placeholder="Add dates" 
+            onfocus="(this.type='date')" onblur="if(!this.value)this.type='text'">
+  </div>
+
+  <button class="btn-search" id="btnHeroSearch">→</button>
+</div>
+      </div>
+      <div class="hero-image">
+        <div
+          class="circle-main"
+          style="background-image: url('figma25/anh/1.jpg')"
+        ></div>
+        <div
+          class="circle-small"
+          style="background-image: url('figma25/anh/2.jpg')"
+        ></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="about-content container">
+        <div class="about-images">
+          <div
+            class="circle-main"
+            style="
+              background-image: url('/figma25/anh/3.jpg');
+              background-size: cover;
+            "
+          ></div>
+          <div
+            class="circle-small"
+            style="
+              background-image: url('/figma25/anh/4.jpg');
+              background-size: cover;
+            "
+          ></div>
+        </div>
+        <div>
+          <p class="section-label">ABOUT US</p>
+          <h2 class="section-title">
+            Our tour plan is to fulfil your dream wish
+          </h2>
+          <p style="color: #666; margin-bottom: 2rem">
+            Litchfield are outlined nothing but enjoy lora journey and quisque
+            ipsum suspendisse ultrices gravida. Risus commodo viverra.
+          </p>
+          <div class="stats">
+            <div class="stat">
+              <div class="stat-number">15</div>
+              <div class="stat-label">Years</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">1k</div>
+              <div class="stat-label">Clients</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">20k</div>
+              <div class="stat-label">Tours</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">4.9</div>
+              <div class="stat-label">Rating</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tours Section -->
+    <section class="tours container" id ="discount">
+      <div class="tours-header">
+        <div>
+          <p class="section-label">TOUR PACKAGES</p>
+          <h2 class="section-title">The amazing places around the world</h2>
+        </div>
+        <div class="nav-buttons">
+          <button class="nav-btn">‹</button>
+          <button class="nav-btn">›</button>
+        </div>
+      </div>
+      <div class="tours-grid">
+        <div
+          class="tour-card"
+          title="Psst... try the Konami code! ⬆️⬆️⬇️⬇️⬅️➡️⬅️➡️"
+        >
+          <div class="tour-image">
+            <div class="tour-image",
+              style="
+                background-image: url('/figma25/anh/8.jpg');
+                background-size: cover;
+              "
+            ></div>
+          </div>
+          <div class="tour-content">
+            <p class="tour-location">India</p>
+            <h3 class="tour-title">
+              Fulfil trip among the exciting temple and warm-content
+            </h3>
+            <div class="tour-footer">
+              <span class="tour-price">$2010</span>
+              <span class="stars">★★★★★</span>
+            </div>
+          </div>
+        </div>
+        <div class="tour-card">
+          <div
+            class="tour-image"
+            style="
+              background-image: url('/figma25/anh/5.jpg');
+              background-size: cover;
+            "
+          ></div>
+          <div class="tour-content">
+            <p class="tour-location">Japan</p>
+            <h3 class="tour-title">
+              History is not there the past but a map of the past
+            </h3>
+            <div class="tour-footer">
+              <span class="tour-price">$5400</span>
+              <span class="stars">★★★★★</span>
+            </div>
+          </div>
+        </div>
+        <div class="tour-card">
+          <div
+            class="tour-image"
+            style="
+              background-image: url('/figma25/anh/6.jpg');
+              background-size: cover;
+            "
+          ></div>
+          <div class="tour-content">
+            <p class="tour-location">Turkey</p>
+            <h3 class="tour-title">
+              The culture captures are scattered taste and unspoiled...
+            </h3>
+            <div class="tour-footer">
+              <span class="tour-price">$3100</span>
+              <span class="stars">★★★★★</span>
+            </div>
+          </div>
+        </div>
+        <div class="tour-card">
+          <div
+            class="tour-image"
+            style="background-image: url('/figma25/anh/7.jpg'); background-size: cover;"
+          >
+          </div>
+          <div class="tour-content">
+            <p class="tour-location">Chile</p>
+            <h3 class="tour-title">
+              You must cultivate your own garden as you like it
+            </h3>
+            <div class="tour-footer">
+              <span class="tour-price">$6100</span>
+              <span class="stars"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="blog" class="container" style="padding: 4rem 2rem;">
+    <div class="tours-header">
+         <div>
+            <p class="section-label">OUR BLOG</p>
+            <h2 class="section-title">Latest News & Stories</h2>
+        </div>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+        <div class="reveal-item" style="background: #fff; padding: 1.5rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+            <div style="height: 200px; background: #eee; border-radius: 15px; margin-bottom: 1rem; background-image: url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=600&q=80'); background-size: cover;"></div>
+            <h3 style="margin: 0.5rem 0;">Top 10 places to visit</h3>
+            <p style="color: #666;">Khám phá những địa điểm du lịch hấp dẫn nhất năm nay...</p>
+        </div>
+        <div class="reveal-item" style="background: #fff; padding: 1.5rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+            <div style="height: 200px; background: #eee; border-radius: 15px; margin-bottom: 1rem; background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80'); background-size: cover;"></div>
+            <h3 style="margin: 0.5rem 0;">How to travel cheap</h3>
+            <p style="color: #666;">Mẹo tiết kiệm chi phí vé máy bay và khách sạn...</p>
+        </div>
+    </div>
+</section>
+    <!-- Testimonials -->
+    <section class="testimonials">
+      <div class="container">
+        <p class="section-label" style="text-align: center">TESTIMONIALS</p>
+        <h2 class="section-title" style="text-align: center">
+          Satisfied travellers around the world
+        </h2>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="quote-mark">"</div>
+            <div class="testimonial-header">
+              <div class="avatar">
+                <div class="avatar", style="background-image: url(/figma25/anh/9.png); background-size: cover;">
+              </div>
+              </div>
+              <div>
+                <h4>Edward Frost</h4>
+                <p style="color: #666; font-size: 0.9rem">USA</p>
+              </div>
+            </div>
+            <div class="stars" style="margin-bottom: 1rem">★★★★★</div>
+            <p style="color: #666; font-size: 0.9rem">
+              Absolutely amazing experience! The team was professional and the
+              destinations were breathtaking.
+            </p>
+          </div>
+          <div class="testimonial-card">
+            <div class="quote-mark">"</div>
+            <div class="testimonial-header">
+              <div class="avatar">
+                <div class="avatar", style="background-image: url(/figma25/anh/10.png); background-size: cover;">
+              </div>
+              </div>
+              <div>
+                <h4>Tamanna Khan</h4>
+                <p style="color: #666; font-size: 0.9rem">Bangladesh</p>
+              </div>
+            </div>
+            <div class="stars" style="margin-bottom: 1rem">★★★★★</div>
+            <p style="color: #666; font-size: 0.9rem">
+              Best tour company ever! Every detail was perfect and the guides
+              were knowledgeable.
+            </p>
+          </div>
+          <div class="testimonial-card">
+            <div class="quote-mark">"</div>
+            <div class="testimonial-header">
+              <div class="avatar">
+              <div class="avatar", style="background-image: url(figma25/anh/11.png); background-size: cover;">
+              </div>
+              </div>
+              <div>
+                <h4>Annabelle Wood</h4>
+                <p style="color: #666; font-size: 0.9rem"></p>
+              </div>
+            </div>
+            <div class="stars" style="margin-bottom: 1rem">★★★★★</div>
+            <p style="color: #666; font-size: 0.9rem">
+              Exceeded all expectations! Will definitely book again for our next
+              adventure.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact"></footer>
+
+    <script>
+      // Konami Code Easter Egg
+      const konamiCode = [
+        "ArrowUp",
+        "ArrowUp",
+        "ArrowDown",
+        "ArrowDown",
+        "ArrowLeft",
+        "ArrowRight",
+        "ArrowLeft",
+        "ArrowRight",
+      ];
+      let konamiProgress = 0;
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === konamiCode[konamiProgress]) {
+          konamiProgress++;
+          if (konamiProgress === konamiCode.length) {
+            triggerKonamiEasterEgg();
+            konamiProgress = 0;
+          }
+        } else {
+          konamiProgress = 0;
+        }
+      });
+
+      function triggerKonamiEasterEgg() {
+        const easterEgg = document.createElement("div");
+        easterEgg.className = "konami-active";
+        easterEgg.textContent = "✈️ 🎉 🌍 🎊 ✨";
+        document.body.appendChild(easterEgg);
+
+        setTimeout(() => {
+          easterEgg.remove();
+        }, 5000);
+      }
+
+      // Logo Click Easter Egg
+      let logoClicks = 0;
+      const logo = document.getElementById("logo");
+
+      logo.addEventListener("click", () => {
+        logoClicks++;
+        if (logoClicks === 5) {
+          showSecretModal();
+          logoClicks = 0;
+        }
+      });
+
+      function showSecretModal() {
+        const modal = document.createElement("div");
+        modal.className = "secret-modal";
+        modal.innerHTML =
+          '<div class="secret-content">' +
+          '<h2 style="font-size: 2rem; margin-bottom: 1rem;">🎊 You found the secret! 🎊</h2>' +
+          '<p style="font-size: 1.2rem; color: #666;">The dev team sends their regards! 👨‍💻👩‍💻</p>' +
+          "</div>";
+        document.body.appendChild(modal);
+
+        setTimeout(function () {
+          modal.remove();
+        }, 3000);
+      }
+    </script>
+   <div id="authModal" class="modal-overlay">
+  <div class="modal-content">
+    
+    <button class="close-modal" id="btnCloseModal">×</button>
+    
+    <div class="modal-tabs">
+      <button class="tab-btn active" id="tabLogin">Đăng nhập</button>
+      <button class="tab-btn" id="tabRegister">Đăng ký</button>
+    </div>
+
+    <form id="loginForm" class="auth-form">
+      <input type="text" id="loginUsername" placeholder="Tên đăng nhập (ví dụ: bin)" required />
+      <input type="password" id="loginPassword" placeholder="Mật khẩu" required />
+      <button type="submit" class="btn-submit">Đăng nhập</button>
+    </form>
+
+    <form id="registerForm" class="auth-form hidden">
+      <input type="text" id="regUsername" placeholder="Tên đăng nhập mới" required />
+      <input type="email" id="regEmail" placeholder="Email" required />
+      <input type="password" id="regPassword" placeholder="Mật khẩu" required />
+      <button type="submit" class="btn-submit">Đăng ký ngay</button>
+    </form>
+    
+  </div>
+</div>
+  
+    <script src="script.js"></script>
+  </body>
+</html>
